@@ -59,7 +59,7 @@ dev = [
   "flet-web==1.0.3",
   "flet-desktop==1.0.3",
   "pytest>=9.0.3,<9.1",
-  "ruff>=0.11,<0.13",
+  "ruff>=0.17.6,<0.18",
   "mypy>=1.15,<2",
   "import-linter==2.15",
 ]
