@@ -3,7 +3,7 @@
 User-visible changes by release. Versions follow the package version
 (`relaydeck --version`).
 
-## 0.3.0
+## 0.3.1
 
 - **Install**: download, check and install RelayDeck with one installer script from the release; it installs uv first if yours is missing, then hands you to setup.
 - **Changes**: each agent card shows what its working folder changed, and opens a Changes screen
@@ -74,6 +74,8 @@ User-visible changes by release. Versions follow the package version
 - **Phone typing row**: the keyboard button is 48 px and the row is 8 px taller.
 - **Settings**: leaving Settings cancels a notifications Turn off or choice save still in flight;
   reopen Settings to see what the server kept.
+- **Release signing**: release files are signed with a new key, the one in `minisign.pub`. 0.3.0
+  was tagged but never released.
 
 ## 0.2.5
 

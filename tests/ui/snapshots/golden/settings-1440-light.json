@@ -265,7 +265,7 @@
                             {
                              "key": "settings-version",
                              "props": {
-                              "value": "RelayDeck 0.3.0"
+                              "value": "RelayDeck 0.3.1"
                              },
                              "slot": "controls",
                              "type": "Text"

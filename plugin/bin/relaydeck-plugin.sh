@@ -15,7 +15,7 @@ export PATH
 EXIT_USAGE=2
 EXIT_NOT_READY=3
 REPO_URL="https://github.com/Hybridhash/relaydeck"
-TAG="v0.3.0"
+TAG="v0.3.1"
 
 FIND=/usr/bin/find
 READLINK=/usr/bin/readlink

@@ -97,7 +97,7 @@ def test_the_setup_popup_prints_the_install_steps_and_waits_for_a_key(tmp_path: 
     result = _run(_home(tmp_path), "setup", stdin="\n")
     assert result.returncode == 3
     assert "mktemp -d" in result.stdout
-    assert "releases/download/v0.3.0/install.sh" in result.stdout
+    assert "releases/download/v0.3.1/install.sh" in result.stdout
     assert "Nothing was installed by this plugin." in result.stdout
     assert "Press Enter to close." in result.stdout
 
@@ -107,7 +107,7 @@ def test_the_other_popups_without_an_installation_show_the_same_steps(
     tmp_path: Path, entry: str
 ) -> None:
     result = _run(_home(tmp_path), entry)
-    assert result.returncode == 3 and "releases/download/v0.3.0/install.sh" in result.stdout
+    assert result.returncode == 3 and "releases/download/v0.3.1/install.sh" in result.stdout
 
 
 @pytest.mark.parametrize("action", ["setup", "pair", "status"])

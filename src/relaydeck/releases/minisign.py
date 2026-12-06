@@ -16,7 +16,7 @@ MAX_SIGNATURE_BYTES = 4096
 
 # The release signing key, the same value as the `minisign.pub` file in the
 # repository root (a test asserts they match).
-PACKAGED_PUBLIC_KEY_B64 = "RWSCC6s9fLHyv+Bb77GuBxWXRp+ZD8egQsZMh6IIH65WpiEZPKRjXIro"
+PACKAGED_PUBLIC_KEY_B64 = "RWRa+if9jLgGOsi7SWtMUR4RTeDpweswNWIkcJxDCOl1LkkFkn76ueWb"
 
 _PUBLIC_ALG = b"Ed"  # the first two decoded bytes of a public key blob
 _PREHASHED_ALG = b"ED"

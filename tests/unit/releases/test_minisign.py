@@ -47,7 +47,7 @@ def test_the_packaged_key_is_the_committed_public_key_file() -> None:
     assert minisign.PACKAGED_PUBLIC_KEY == minisign.parse_public_key(
         (ROOT / "minisign.pub").read_bytes()
     )
-    assert minisign.PACKAGED_PUBLIC_KEY.key_id[::-1].hex().upper() == "BFF2B17C3DAB0B82"
+    assert minisign.PACKAGED_PUBLIC_KEY.key_id[::-1].hex().upper() == "3A06B88CFD27FA5A"
 
 
 def test_a_wrong_key_id_is_refused() -> None:

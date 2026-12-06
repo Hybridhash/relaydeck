@@ -34,8 +34,8 @@ against a wheel you built (`uv build --wheel`), point it at the local wheel; it 
 hash-checked:
 
 ```sh
-RELAYDECK_WHEEL=dist/relaydeck-0.3.0-py3-none-any.whl \
-  RELAYDECK_WHEEL_SHA256="$(shasum -a 256 dist/relaydeck-0.3.0-py3-none-any.whl | cut -d' ' -f1)" \
+RELAYDECK_WHEEL=dist/relaydeck-0.3.1-py3-none-any.whl \
+  RELAYDECK_WHEEL_SHA256="$(shasum -a 256 dist/relaydeck-0.3.1-py3-none-any.whl | cut -d' ' -f1)" \
   sh dist-web/install.sh
 ```
 

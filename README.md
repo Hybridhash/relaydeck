@@ -150,7 +150,7 @@ checks everything else and fixes what it safely can. The web app and the
 update record are the signed parts; setup verifies those separately.
 
 ```sh
-d=$(mktemp -d) && curl -fsSL -o "$d/install.sh" https://github.com/Hybridhash/relaydeck/releases/download/v0.3.0/install.sh && /bin/sh "$d/install.sh"
+d=$(mktemp -d) && curl -fsSL -o "$d/install.sh" https://github.com/Hybridhash/relaydeck/releases/download/v0.3.1/install.sh && /bin/sh "$d/install.sh"
 ```
 
 The `companion` extra carries the server parts (FastAPI, uvicorn and the Flet web mount). Always install
@@ -212,7 +212,7 @@ commands, installs nothing and never approves a pairing on its own. It is option
 are available from the `relaydeck` CLI. Install RelayDeck first (step 1), then:
 
 ```sh
-herdr plugin install Hybridhash/relaydeck/plugin --ref v0.3.0
+herdr plugin install Hybridhash/relaydeck/plugin --ref v0.3.1
 ```
 
 Herdr shows a preview of the manifest and commands before confirming. To remove it later:
@@ -277,7 +277,7 @@ the companion, or want to do a step by hand. The connector key is one per user, 
    `~/flutter/3.44.8`):
 
    ```sh
-   git clone https://github.com/Hybridhash/relaydeck.git && cd relaydeck && git checkout v0.3.0
+   git clone https://github.com/Hybridhash/relaydeck.git && cd relaydeck && git checkout v0.3.1
    uv sync --locked --extra companion --group dev
    scripts/build_web_client.sh ~/relaydeck-web
    FLET_WEB_PATH=~/relaydeck-web relaydeck start --connect-herdr

@@ -76,7 +76,7 @@
                                 "value": "normal"
                                }
                               },
-                              "value": "RELAYDECK · VERSION 0.3.0"
+                              "value": "RELAYDECK · VERSION 0.3.1"
                              },
                              "slot": "controls",
                              "type": "Text"
@@ -1547,7 +1547,7 @@
                                             "value": "normal"
                                            }
                                           },
-                                          "value": "Version 0.3.0"
+                                          "value": "Version 0.3.1"
                                          },
                                          "slot": "controls",
                                          "type": "Text"
